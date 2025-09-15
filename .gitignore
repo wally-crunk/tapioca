@@ -1,0 +1,69 @@
+# Bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+*.egg
+*.whl
+*.manifest
+*.spec
+
+# PyInstaller
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# Testing / Coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+.hypothesis/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS / misc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local override config
+.local/
+*.log
+
+# Optional - If you're using secrets or keys
+*.pem
+*.key
+*.crt
+
+# Optional - AWS or cloud credentials
+.aws/
+.amazonq/
+
+

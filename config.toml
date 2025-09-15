@@ -1,0 +1,16 @@
+[api_keys]
+ra_sungod_key = ""   # your key here
+ptpimg_key = ""      # your key here
+imgbb_key = ""       # your key here
+discogs_key = ""     # your key here
+
+[trackers.red]
+name = "RED"
+url = "https://rxxxxxxx.xx"     # put the RED url here
+api_key = ""         # your key here
+
+[trackers.ops]
+name = "OPS"
+url = "https://oxxxxxx.xxxxxxx" # put the OPS url here
+api_key = ""         # your key here
+
